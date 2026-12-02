@@ -17,11 +17,11 @@ I'm still trying to figure out how that github thing works.
 
 ### Here are some pointless stats that look very pretty :
 
-![Phantomwise's Stats](https://github-readme-stats.vercel.app/api?username=Phantomwise&theme=radical&show_icons=true&hide_border=true&count_private=true)
+![Phantomwise's Stats](https://github-readme-stats-extended.vercel.app/api?username=Phantomwise&theme=radical&show_icons=true&hide_border=true&count_private=true)
 
 ![Phantomwise's Streak](https://github-readme-streak-stats.herokuapp.com/?user=Phantomwise&theme=radical&hide_border=true)
 
-![Phantomwise's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Phantomwise&theme=radical&show_icons=true&hide_border=true&layout=compact)
+![Phantomwise's Top Languages](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=Phantomwise&theme=radical&show_icons=true&hide_border=true&layout=compact)
 
 Ooooh look at those colors !
 
